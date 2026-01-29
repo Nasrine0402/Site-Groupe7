@@ -1,0 +1,5 @@
+*
+!*.php
+!*.css
+!.gitignore
+test_site.php
